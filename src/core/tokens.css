@@ -1,0 +1,41 @@
+
+
+/* ==========================================================================
+   Design Tokens - Claymorfismo (Rama: estilo-3-clay)
+   ========================================================================== */
+:root {
+    --font-family: 'Fredoka One', 'Nunito', system-ui, sans-serif;
+    
+    /* Paleta Pastel Saturada */
+    --bg-app: #E0E7FF; 
+    --bg-surface: #FFFFFF;
+    --bg-surface-el: #F3F4F6;
+    --text-main: #1E1B4B;
+    --text-muted: #4F46E5;
+    
+    /* Colores Tipo Goma */
+    --color-primary: #6366F1;
+    --color-primary-hover: #4F46E5;
+    --color-danger: #F87171;
+    --color-success: #4ADE80;
+
+    /* Geometría Inflada */
+    --border-width: 0px;
+    --border-color: transparent;
+    --border-radius: 30px; 
+    
+    /* Bloque de Sombras Duales Internas y Externas (Efecto Arcilla) */
+    --box-shadow-card: 
+        9px 9px 18px #C7D2FE, 
+        -9px -9px 18px #FFFFFF, 
+        inset -6px -6px 10px rgba(0, 0, 0, 0.05), 
+        inset 6px 6px 10px rgba(255, 255, 255, 0.8);
+        
+    --box-shadow-btn: 
+        4px 4px 12px rgba(99, 102, 241, 0.35),
+        inset -3px -3px 6px rgba(0, 0, 0, 0.15),
+        inset 3px 3px 6px rgba(255, 255, 255, 0.4);
+    
+    --backdrop-blur: none;
+    --transition-speed: 0.2s;
+}
