@@ -1,0 +1,32 @@
+/* ==========================================================================
+   Design Tokens - Flat Design (Rama: estilo-1-flat)
+   ========================================================================== */
+:root {
+    --font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    
+    /* Paleta Cromática Sólida */
+    --bg-app: #FFFFFF;
+    --bg-surface: #F2F2F2;
+    --bg-surface-el: #FFFFFF;
+    --text-main: #1A1A1A;
+    --text-muted: #5C5C5C;
+    
+    /* Semántica Industrial */
+    --color-primary: #0078D4; 
+    --color-primary-hover: #005A9E;
+    --color-danger: #E81123;
+    --color-success: #107C41;
+
+    /* Fronteras y Estructura Ortoedral */
+    --border-width: 2px;
+    --border-color: #1A1A1A;
+    --border-radius: 0px; 
+    
+    /* Ausencia de Profundidad */
+    --box-shadow-card: none;
+    --box-shadow-btn: none;
+    --backdrop-blur: none;
+    
+    /* Rendimiento Puro */
+    --transition-speed: 0s;
+}
